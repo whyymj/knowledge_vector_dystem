@@ -1,0 +1,8 @@
+Based on the following context from company knowledge base, answer the question. If the context does not contain relevant information, say so.
+
+Context:
+{context}
+
+Question: {query}
+
+Answer:

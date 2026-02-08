@@ -1,0 +1,42 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv
+venv
+env
+.env
+.env.*
+!.env.example
+
+# IDE / 本地
+.idea
+.vscode
+.cursor
+*.swp
+*.swo
+.DS_Store
+
+# 测试与文档（镜像内可不含）
+tests/
+.pytest_cache
+.coverage
+htmlcov
+*.md
+!README.md
+
+# 数据与日志（运行时挂载，不打包进镜像）
+data/
+*.log
+logs/
+
+# 其他
+scripts/*.local.*
+*.local.yaml

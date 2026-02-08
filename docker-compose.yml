@@ -1,0 +1,39 @@
+# 企业级知识向量系统 - Docker Compose（单机部署）
+# 使用方式：docker compose up -d
+# 接口：http://<host>:8000  API 文档：http://<host>:8000/docs
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: company-knowledge-vector-api:latest
+    container_name: company-knowledge-vector-api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=prod
+      - CHROMA_PERSIST_DIRECTORY=/app/data/chroma
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      # 大模型与数据源等敏感/环境相关项请通过 .env 或下方 environment 注入
+      # - LLM_API_KEY=${LLM_API_KEY}
+      # - LLM_BASE_URL=${LLM_BASE_URL}
+      # - LLM_MODEL=${LLM_MODEL}
+    env_file:
+      - .env
+    volumes:
+      # 持久化向量库与同步状态
+      - chroma_data:/app/data/chroma
+      # 可选：挂载会议记录目录
+      # - ./data/meetings:/app/data/meetings:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+volumes:
+  chroma_data:

@@ -1,0 +1,452 @@
+无跨域浏览器
+
+open -n /Applications/Google\ Chrome.app/ --args --disable-web-security --disable-ipv6 --disable-async-dns --user-data-dir=/Users/smzdm/Documents/MyChromeDevUserData
+
+清理快服务中心、负一屏、快应用引擎和桌面的缓存
+adb shell pm clear com.hihonor.servicecenter
+adb shell pm clear com.hihonor.hiboard
+adb shell pm clear com.hihonor.quickengine
+adb shell pm clear com.hihonor.android.launcher
+
+麻烦安装这个版本的快服务中心后清理缓存移除卡片再重新添加
+1、因为是低版本覆盖高版本，请用 adb install -r -d xxx 命令进行安装
+2、需要关闭应用市场自动更新功能：应用市场--我的--设置--自动更新应用--关闭
+
+Sso账号密码
+lizhiyong
+1234zxcvB
+
+open https://npm.taobao.org/sync/ws-event-bus
+同步镜像
+
+Git token
+-zypbyJ7ah9bQVRyBm1y
+
+npm config set registry=https://npm-team.smzdm.com/
+npm config set registry=https://registry.npmjs.org
+open https://npm.taobao.org/sync/connect
+ sudo open -a "Visual Studio Code"
+
+https://gitlab-team.zdm.net/fe/h5_shangye_ssr/-/blob/develop/assets/images/website/liuliang.png
+
+wuhao@zhidemai.com
+
+password: Belldandy_13579 Belldandy_02468 Wuhao870623 WuhaoSSO123 
+
+
+
+langChain:
+!j2HKACJKC2tjJ7A
+
+
+
+davinci sso
+用户名：chenxin03
+密码：CHENxin220422
+
+
+
+2022.03.16
+
+https://confluence-team.smzdm.com/pages/viewpage.action?pageId=30244009 用户需求排期表
+https://confluence-team.smzdm.com/pages/viewpage.action?pageId=145258806 风控需求排期表
+研发测试的排期时间以排期表的为准 每个版本的前端排期同步到这个表里
+
+
+1. 20220308「什么值得买」微信小程序技术评审
+https://confluence-team.smzdm.com/pages/viewpage.action?pageId=145232063
+
+2. Z-APM 性能监控平台
+https://zapm-bgm.smzdm.com/#/analysis/carton
+
+3. 【微信小程序】账号登录+我的
+https://jira-team.smzdm.com/browse/HAOJIA-17255
+
+4.GROWTH-11923新微信后台支持自动回复
+https://jira-team.smzdm.com/browse/GROWTH-11923
+
+
+2022.03.17
+https://jira-team.smzdm.com/browse/HAOJIA-17264
+https://jira-team.smzdm.com/browse/HAOJIA-17520
+
+dot系统——用于230环境发布
+https://dot-itoamms.smzdm.com/#/appBuild?id=511&proId=15&appKey=zhiyou-m-smzdm-com&frameworkType=php%26k8s
+DOT使用文档 https://confluence-team.smzdm.com/pages/viewpage.action?pageId=45029786
+
+测试用例
+https://qa-platform-itoamms.smzdm.com/index/#/zcase/runcase?project_name=APP&project_version=APP%20V10.2.35&level=&type=type_rd_test&result_type=&issues_id=&author=%E8%91%A3%E6%99%B6&assignee=%E6%AD%A6%E6%B5%A9
+
+
+2022.03.22
+
+需求：
+https://jira-team.smzdm.com/browse/HAOJIA-17264
+https://jira-team.smzdm.com/browse/HAOJIA-17520
+
+工期表：
+https://shimo.zdm.net/sheets/2OM6he2JqgAztFUV/mRW9p
+
+2022.03.24
+
+api文档
+https://yapi-team.smzdm.com/project/451/interface/api/58622
+https://yapi-team.smzdm.com/project/451/interface/api/58764
+
+2022.03.30
+yapi:
+【好价】微信小程序好价评论模块
+https://yapi-team.smzdm.com/project/395/interface/api/58966
+
+
+4.01
+待评估需求
+https://jira-team.smzdm.com/browse/APP-639373  这个需求了解下 后端应该是陶麟
+https://jira-team.smzdm.com/browse/PC-24696
+
+4.02
+前端：https://jira-team.smzdm.com/browse/APP-639373 智齿客服需求
+
+4.14
+APP-638920 百科-积木详情页改版
+https://jira-team.smzdm.com/browse/APP-638920
+
+4.18
+APP-639664 品牌号前台展示调整
+https://jira-team.smzdm.com/browse/APP-639664
+
+用户部分项目: h5_user
+好价: app_hybrid_v10
+
+
+4.19
+PC-24714 内容安全审核系统V2.1.0-高风险文章预警与管理需求
+https://jira-team.smzdm.com/browse/PC-24714
+
+Api
+
+https://yapi-team.smzdm.com/project/1809/interface/api/60787
+
+任务排期表
+https://shimo.zdm.net/sheets/2OM6he2JqgAztFUV/zlHDQ
+
+
+4.21
+https://jira-team.smzdm.com/browse/APP-639855 置顶评论数据摸底
+https://jira-team.smzdm.com/browse/GROWTH-12420 服务号外部触点外优化需求
+https://jira-team.smzdm.com/browse/GROWTH-12430 礼品兑换后台地址增加省市区信息及导出优化
+
+
+4.26
+https://jira-team.smzdm.com/browse/APP-639664 品牌号前台展示调整【优先级第二】
+https://jira-team.smzdm.com/browse/APP-639676 PC端已签到状态同步APP端
+https://jira-team.smzdm.com/browse/APP-639717 达人粉丝运营功能一期
+相关项目： pc_haojia / app_hybrid_v10 / h5_user / zdm_pc_global / static_resources
+
+https://jira-team.smzdm.com/browse/GROWTH-12282 【服务号】新微信后台支持导入用户群包【优先级第一】
+https://jira-team.smzdm.com/browse/HAOJIA-18426	【微信小程序】好价、晒物、长文评论优化
+https://jira-team.smzdm.com/browse/HAOJIA-18526	"【微信小程序】点值、收藏优化"
+https://jira-team.smzdm.com/browse/HAOJIA-18793 HAOJIA-18793 百度小程序】增加一键返回顶部、复制功能
+
+5.13
+https://jira-team.smzdm.com/browse/PC-24736 文章评论开关配置_内容安全审核系统迭代
+https://jira-team.smzdm.com/browse/PC-24732 个人工作台展示_内容安全审核系统
+
+5.17
+https://jira-team.smzdm.com/browse/GROWTH-12454  【内容输出合作】荣耀智慧服务平台卡片内容接入合作
+
+# 临时账号
+https://developer.hihonor.com/cn/home
+13522806051
+smzdm2020
+需要短信验证 找海璇
+
+
+5.20
+https://jira-team.smzdm.com/browse/FENGKONG-43 自研图库需求汇总_20220401
+
+yapi
+https://yapi-team.smzdm.com/project/1930/interface/api/62470
+
+5.25
+https://jira-team.smzdm.com/browse/GROWTH-12526  
+git：www/feature/GROWTH-12526_社区指导原则内容更新_wuhao 
+
+https://jira-team.smzdm.com/browse/PC-24760  等待后端中
+git：bgm_user_zhijian/feature/PC-24760_分发统计管理新增用户信息看板_内容安全审核系统迭代_wuhao 
+
+https://jira-team.smzdm.com/browse/PC-24759
+git：bgm_user_zhijian/feature/PC-24759_品牌号举报审核区_内容安全审核系统_wuhao 
+
+
+5.30
+https://jira-team.smzdm.com/browse/APP-634167  大前端性能监控平台（五期）https://zapm-bgm.smzdm.com/
+
+
+6.13
+https://jira-team.smzdm.com/browse/APP-641807  APP-641807 长文新增插入社区内容组件
+线上：https://post.smzdm.com/edit/awxl6w2p
+
+https://jira-team.smzdm.com/browse/APP-641855 APP-641855 【服务号】引导关注切换为小程序原生页面
+https://jira-team.smzdm.com/browse/APP-641856 APP-641856 【服务号】模版消息统一管理页
+https://jira-team.smzdm.com/browse/GROWTH-12730 GROWTH-12730【服务号】微信小程序触点位修改
+
+
+7.06
+1. https://jira-team.smzdm.com/browse/APP-642351    APP-642351 大前端性能监控平台（六期）
+
+7.11
+
+1.https://jira-team.smzdm.com/browse/APP-642490;  APP-642490 爆料页优化需求
+2.https://jira-team.smzdm.com/browse/HAOJIA-19363  HAOJIA-19363 质检后台-618复盘优化需求
+Project: bgm_zhijian
+
+3.https://jira-team.smzdm.com/browse/GROWTH-12843  GROWTH-12843【内容输出合作】荣耀智慧服务平台快应用卡片优化	
+
+
+7.21
+https://jira-team.smzdm.com/browse/HAOJIA-19427  HAOJIA-19427 优惠后台-文章聚合规则代码使用交互优化
+
+
+
+8.08
+
+1.https://jira-team.smzdm.com/browse/APP-643460  APP-643460  中间页支持非好价内容取消分数&晒物更名
+Project：(1)comp_go_talk
+	(2)pc_haojia
+	（3）static_resources
+	（4）mobile_v2
+
+2.https://jira-team.smzdm.com/browse/SHEQU-17802 SHEQU-17802  长文坚持奖励和新人奖励文案调整
+
+3.https://jira-team.smzdm.com/browse/SHEQU-17792 SHEQU-17792 【创作者】创作者数据优化需求
+Project: h5_user   static_resources
+
+4.https://jira-team.smzdm.com/browse/SHEQU-17794 SHEQU-17794 【创作者】达人认证规则调整
+Project: 1.mobile_v2 （dot-key: article-web）
+	2.pc_v1  （dot-key: post-m-smzdm-com）
+
+5.https://jira-team.smzdm.com/browse/SHEQU-17793 SHEQU-17793 【创作者】内容激励策略调整
+Project: h5_user
+
+6.https://jira-team.smzdm.com/browse/PC-24870 PC-24870 社区业务接入安全审核_安全审核后台V2.7.0
+Project: bgn_user_zhijian
+
+9.https://jira-team.smzdm.com/browse/APP-643776  APP-643776
+长文编辑器添加内容卡片功能晒物tab更改需求
+Project: zdm_ueditor   zdm_ueditor_v1
+
+7. https://zhidemai.feishu.cn/docx/doxcnr9z3VKizcVIEvs5bilOWxd  APP-642697:评论区体验优化1.0
+Project：app_hybrid_v10
+
+
+
+9.08
+1.https://zhidemai.feishu.cn/docx/doxcnlHSkltfq7mm5JtJszN8ewf     APP-645047 22年站内拉新活动
+Project: h5_user static_resources
+ 
+
+10.12
+1.https://jira-team.smzdm.com/browse/APP-646128 APP-646128  APP-创作数据更新时间提醒
+
+2.https://jira-team.smzdm.com/browse/GROWTH-13171 GROWTH-13171 实物兑换订单中强制填写省市区信息
+
+h5_user/address   static_user
+
+3.https://jira-team.smzdm.com/browse/HAOJIA-19427 HAOJIA-19427 优惠后台-文章聚合规则代码使用交互优化
+   zdm_editor_v1
+
+4.GROWTH-13183 津贴购支持创建多商品池GROWTH-13199 津贴购支持创建多商品池
+h5_user
+
+10.26
+
+1.https://jira-team.smzdm.com/browse/SHEQU-18225  SHEQU-18225 创作任务需求V1.0版本
+h5_user / static_resources
+
+11.02
+https://jira-team.smzdm.com/browse/GROWTH-13366 GROWTH-13366 促活版津贴购后台新增按钮及价格文案配置选项
+
+
+11.14
+1.https://jira-team.smzdm.com/browse/APP-647355 APP-647355 创作数据全量展示阅读量
+h5_user
+
+
+2.https://zhidemai.feishu.cn/wiki/wikcnen4I8uliyFp3LKF7Jd4Tad  长文后台Pgc添加笔记卡片需求
+
+11.18
+1.https://jira-team.smzdm.com/browse/GROWTH-13275 GROWTH-13275 通用奖品后台新增原创分、流量券类型奖励
+h5_user/static_resources
+
+2.https://jira-team.smzdm.com/browse/APP-646942 APP-646942 商品页内容组织V2.0
+app_hybrid_v10
+
+3.https://jira-team.smzdm.com/browse/SHEQU-18371 SHEQU-18371 长文后台Pgc添加笔记卡片需求
+Zdm_ueditor_v1
+
+4.https://jira-team.smzdm.com/browse/PC-24985  PC-24985 PC签到风控策略前置
+
+
+12.09
+
+1.https://jira-team.smzdm.com/browse/GROWTH-13627;jsessionid=3E178C3F6CE02812396B7DFFFC66C6C5 
+GROWTH-13627 22年年终回馈--瓜分活动
+comp_carveup / comp_articleList  /comp_shaiwu
+
+2.
+
+12.26
+1.https://jira-team.smzdm.com/browse/APP-648861 APP-648861 捷兴信源合规整改-隐私协议更新
+static_resources
+
+2.https://jira-team.smzdm.com/browse/APP-648788 APP-648788 低质内容不发放基础奖励
+h5_shequ / h5_user
+
+3.https://jira-team.smzdm.com/browse/SHEQU-18668  SHEQU-18668 社区中心-大众评审官
+
+
+
+2023.01.06
+https://jira-team.smzdm.com/browse/GROWTH-13782 GROWTH-13782 方舟弹幕组件—“2023年 我要”活动 - 飞书云文档
+
+
+
+2023.02.21
+1.https://jira-team.smzdm.com/browse/APP-649867 个人主页优化---支持分享、置顶、展示圈子
+git: mobile_user_ssr / mobile_haojia_ssr / mobile_shequ_ssr / mobile_v2
+
+
+2023.02.28
+https://jira-team.smzdm.com/browse/GROWTH-13865 GROWTH-13865 方舟平台—文章流组件自动抓取功能优化 
+Git: comp_articleList / comp_shaiwu / comp_sign_in
+
+
+2023.03.06
+
+https://jira-team.smzdm.com/browse/APP-650535 APP-650535 10.4.30华为应用市场相关-隐私协议增加陀螺仪传感器描述
+
+2023.03.18
+https://jira-team.smzdm.com/browse/APP-650899 APP-650899 众测频道改版
+
+
+
+2023.03.27
+https://jira-team.smzdm.com/browse/GROWTH-13983  GROWTH-13983  图片验证码绕过问题
+static_user
+
+03.28
+https://jira-team.smzdm.com/browse/FE-2217 FE-2217 3月13日 | 微信小程序用户协议浮层不同意的话没法关闭
+
+
+3.30
+https://jira-team.smzdm.com/browse/GROWTH-14034 GROWTH-14034 方舟可视化平台—新增营销激励账户组件 + 营销激励兑换组件 +营销激励抽奖组件优化
+
+https://jira-team.smzdm.com/browse/APP-651094  APP-651094 个人主页-支持圈子、置顶、复制id
+
+4.4
+1.我的钱包暗色模式修改
+h5_finance
+
+4.6
+1.https://jira-team.smzdm.com/browse/SHEQU-19158 SHEQU-19158 创作数据延迟更新弹窗
+h5_user
+
+4.15
+https://jira-team.smzdm.com/browse/SHEQU-19259 SHEQU-19259 【P0】好店众测、品牌众测申请需关注账号
+
+4.19
+https://jira-team.smzdm.com/browse/GROWTH-14112 GROWTH-14112 嘉年华活动
+
+4.26
+https://jira-team.smzdm.com/browse/GROWTH-14150 GROWTH-14150 签证小工具-修改小程序头部信息
+
+5.16
+https://jira-team.smzdm.com/browse/APP-652635;jsessionid=B9DF8A842F3D04719615045E4B412CDD APP-652635 ZAPM页面加载速度数据查询页面
+
+5.18-6.18 SHEQU-19070 PC端长文编辑器重构需求PRD（一期）
+
+6.18 
+【PRD】钱袋打款对接灵活用工平台
+用户注册&登录接入风险管控策略 - 用户前台
+static_resource、 static_user
+dot: h5-smzdm-com  / zhiyou-smzdm-com
+
+
+
+8.21 
+1.冷启用户打标-活动/渠道打标能力
+git： deeplink / editpr-fangzhou / h5-user
+Dot: fe-zhuanti-editor / fe-zhuanti-server / fe-hash-user
+
+2.FS-11579900_编辑器打通
+git: z-editor / pc-z-editor / app_hybrid_editor / app_hybrid_article_editor / app_z_editor / pc_shequ / mobile_shequ_ssr / mobile_v2 / app_hybrid_v10 / wx_smzdm / static_detail_base / static_resources
+
+3.编辑器table插件
+z-editor / pc-z-editor
+
+4.冷启用户打标-活动/渠道打标能力——功能函数封装
+https://project.feishu.cn/smzdmsyb/story/detail/15069113?parentUrl=%2Fsmzdmsyb%2FstoryView%2F5AqolGaVR7
+Branch: feature/FE-0000_活动/渠道打标能力封装_wh
+
+2023.08.25
+1.https://project.feishu.cn/smzdmsyb/story/detail/15082998?parentUrl=%2Fsmzdmsyb%2FstoryView%2FHGc0VEgIg  百大值友活动需求
+comp_zhiyou_list/comp_zhiyou_info/comp_image_nav
+2.https://project.feishu.cn/smzdmsyb/story/detail/15027893?parentUrl=%2Fsmzdmsyb%2FstoryView%2FHGc0VEgIg.  【详情页项目】图片分享体验优化
+3.https://project.feishu.cn/smzdmsyb/story/detail/11583243?parentUrl=%2Fsmzdmsyb%2FstoryView%2FHGc0VEgIg 【百大值友】个人主页增加活动入口 & 优化成就称号展示区域 
+4.table插件
+
+5.https://zhidemai.feishu.cn/wiki/JTzPwEXCRiN4XVkW1NzcSBa1n6f 编辑器引入AI辅助创作 
+git: Z-editor / pc-z-editor
+
+
+
+
+
+2023.09.23
+1. 【PRD】方舟支持浮层资源位  https://zhidemai.feishu.cn/wiki/KHjAwygz2igj6gk6LVgcRy4onrf
+Git: comp_popup
+
+2. 兑换后台 - 接入京东的京豆/京东支付立减券/白条支付立减券 https://zhidemai.feishu.cn/wiki/H0n2wA5Dmi5kVhkPmHPcOL3enjf
+Git: h5_user
+3. 个人信息下载提交页面开发
+h5_user
+
+
+2023.11.09
+方舟内容组件兼容无限流加载+评测频道页面生产 https://project.feishu.cn/smzdmsyb/story/detail/21103075?parentUrl=%2Fsmzdmsyb%2FuserGantt%2F-X3TlM-4g&activeStateId=state_16
+
+Git: comp_goodsList / comp_articleList / comp_shaiwu / bgm_fangzhou / editor_fangzhou
+
+2023.12.18
+1. CMS-编辑器图片支持跳转超链接 https://project.feishu.cn/smzdmsyb/story/detail/16241858?parentUrl=%2Fsmzdmsyb%2FuserGantt%2F-X3TlM-4g%3Fscope%3Dworkspaces%26node%3D7995665&scope=workspaces&node=7995665&activeStateId=state_16
+Git: z-editor/pc-shequ
+
+
+2. 线上bug  https://applink.feishu.cn/client/message/link/open?token=AmJgwd%2FgREAcZYJOk8aFwAQ%3D
+
+2024.03.13
+1. 小红书轮播效果调研与实现
+2. 气泡碰撞效果实现
+3. damo平台热区、热门话题组件
+4. 任务中台需求 * 2
+5. 商业官网开发
+
+2024.03.26
+1. 【PRD】任务系统 — 发布笔记/原创/转载增加质量分条件 + 转载增加互动值+后台操作优化 3.29-4.01
+git: bgm_task
+
+2. 【PRD】通用奖品后台 — 新增贡献值类型奖励 + 任务场景兼容 3.26-3.26
+git: bgm_task
+
+3. 【接风控】PC-个人中心注册/登录入口接入风控策略需求 4.02-4.02
+git: static_user
+
+4. 【用户画像】用户分群后台-分群用户数智能扩充 3.27-3.27
+git: bgm_operate
+
+5.  新品试用前后台 3.27 - 3.29
+git: h5_shequ / static_resources 
+
+6.  特殊状态&空状态&小草图替换 3.26-3.26
+Git : Z-damo / static_resources / h5_user / h5_shequ / comp_task

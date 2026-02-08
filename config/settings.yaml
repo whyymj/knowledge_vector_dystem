@@ -1,0 +1,44 @@
+# 正式配置；环境变量与 .env 可覆盖同名项
+environment: dev
+
+chroma:
+  persist_directory: ./data/chroma
+  collection_prefix: company_knowledge
+  embedding_model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+
+# 上传文件摄入（POST /ingest/upload）
+upload:
+  allowed_extensions: [".txt", ".md", ".py", ".json", ".yaml", ".yml", ".rst", ".csv"]
+  max_bytes_per_file: 5242880   # 5MB
+  max_content_length: 50000    # 单文件内容截断长度（字符）
+  # 为每条上传文档附加的 metadata，可用于检索过滤（仅支持 str/int/float/bool）
+  default_metadata:
+    source: upload
+    # channel: web
+    # project: my_project
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  cors_origins: ["*"]
+
+llm:
+  api_key: ""
+  base_url: https://api.deepseek.com
+  model: deepseek-chat
+  provider: deepseek
+  temperature: 0.7
+  max_tokens: 2048
+  request_timeout: 60
+
+data_source:
+  git_repo_path: null
+  confluence_base_url: ""
+  confluence_token: ""
+  confluence_space_keys: []
+  jira_base_url: ""
+  jira_token: ""
+  jira_jql: "order by updated DESC"
+  meeting_records_path: ./data/meetings
+  local_files_path: ./data/local_docs
+  local_file_extensions: [".txt", ".md", ".py", ".json", ".yaml", ".yml", ".rst", ".csv"]
